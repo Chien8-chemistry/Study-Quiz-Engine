@@ -1,0 +1,16 @@
+{
+  "id": "QUIZ001",
+  "settings": {
+    "knowledgeSource": "Mixed",
+    "lessonSelection": "All",
+    "questionCount": 20,
+    "difficulty": "Mixed"
+  },
+  "questions": [
+    "Q001",
+    "Q002",
+    "Q003"
+  ],
+  "totalQuestions": 20,
+  "totalPoints": 20
+}

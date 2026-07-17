@@ -1,0 +1,19 @@
+{
+  "id": "Q001",
+  "knowledgeId": "VOC001",
+  "type": "multiple-choice",
+  "difficulty": "easy",
+  "question": "Choose the correct meaning of 'offer'.",
+  "options": [
+    "Provide something",
+    "Reject something",
+    "Delay something",
+    "Increase something"
+  ],
+  "answer": "Provide something",
+  "explanation": "Offer means to present or provide something.",
+  "hint": "Think about business communication.",
+  "tags": [
+    "Vocabulary"
+  ]
+}
